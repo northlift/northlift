@@ -13,7 +13,7 @@ Based in Germany. Focused on Kubernetes/GitOps, delivery platforms, supply-chain
 | [Delivery Platform Case Study](https://github.com/northlift/delivery-platform-case-study) | Sanitized case study of five delivery control points — Build, Authorize, Deploy, Verify, Recover — and why deployment progress is not proof of restored behavior. |
 | [Infrastructure Lab](https://github.com/northlift/infrastructure-lab) | Earlier hybrid K3s/EKS GitOps lab and architectural reference using OpenTofu, Helm, Argo CD, Cloudflare and observability tooling; treat credentials and deployment choices as lab-only, not a production security baseline. |
 
-Each project README states its trust boundary and non-goals.
+Each project documents its intended scope, assumptions and limitations.
 
 ## Focus
 
